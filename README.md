@@ -4,6 +4,7 @@ Welcome to my project index! Here you can find a comprehensive list of my work, 
 
 ## 🔎 Digital Verification (SystemVerilog & UVM)
 
+- **[UVM Bug Hunt: Pipelined Dot-Product Unit (vec4_dot)](https://github.com/DanielCazacu25/PRACTICE_vec4)** - Black-box UVM verification of a 3-stage pipelined Q8.8 fixed-point dot-product unit, working only from the specification. Found and reported 3 RTL bugs, with SVA, 100% functional coverage and a 200-seed Python regression.
 - **[UVM_Based_AXI4_Lite_Testbench](https://github.com/DanielCazacu25/UVM_Based_AXI4_Lite_Testbench)** - UVM verification environment for the AXI4-Lite protocol, utilizing the Register Abstraction Layer (RAL) for efficient register access and checking.
 - **[UVM_Based_ALU_Testbench](https://github.com/DanielCazacu25/UVM_based_ALU_testbench)** - A complete UVM environment for an ALU, featuring agents, scoreboards, and functional coverage.
 - **[UVM_Based_Async_FIFO_Testbench](https://github.com/DanielCazacu25/UVM_Based_Async_FIFO_Testbench)** - Verification of an Asynchronous FIFO using UVM methodologies to handle different clock domains.
